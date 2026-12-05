@@ -1,0 +1,22 @@
+# Build output
+build/
+*.class
+
+# Private build seed (baked into the owner's APK only)
+seed.properties
+
+# Signing key for the personal build: never publish it, it would let anyone
+# sign an update Android accepts over the owner's install.
+debug.keystore
+*.jks
+*.keystore
+
+# The seeded personal APK stays local
+dist/pocketpg-personal-seeded.apk
+dist/*-personal*.apk
+
+# Tooling noise
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
