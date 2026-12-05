@@ -5,7 +5,7 @@ build/
 # Private build seed (baked into the owner's APK only)
 seed.properties
 
-# Signing key for the personal build: never publish it, it would let anyone
+# Signing key for the personal build: never publish it, it would let anyonee
 # sign an update Android accepts over the owner's install.
 debug.keystore
 *.jks
