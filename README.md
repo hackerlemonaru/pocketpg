@@ -5,9 +5,8 @@
 <h1 align="center">PocketPG</h1>
 
 <p align="center">
-  <b>PostgreSQL 18.7, a WebSocket client gateway and a complete management API,<br>
-  running natively on an ordinary Android phone.</b><br>
-  <sub>No root. No proot. No Docker. No VPS. No second app to install.</sub>
+  <sub>PostgreSQL 18.7, a WebSocket client gateway and a complete management API —<br>
+  running natively on an ordinary Android phone. No root. No proot. No Docker. No VPS.</sub>
 </p>
 
 <p align="center">
