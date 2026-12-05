@@ -1,21 +1,84 @@
-MIT License
+PocketPG — Proprietary Software License
+=======================================
 
-Copyright (c) 2026 PocketPG contributors
+Copyright (c) 2026 hackerlemonaru. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PocketPG (the "Software"), including its source code, documentation, artwork and
+the APKs published from this repository, is the exclusive property of the
+copyright holder. It is made publicly visible on GitHub for transparency,
+reference and evaluation only. **Public visibility is not an open-source
+license**, and no rights are granted except those stated below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Rights not granted
+---------------------
+Without prior written permission from the copyright holder, you may not:
 
+  1. copy, reproduce, mirror or redistribute the Software, in source or in
+     binary form, in whole or in part;
+  2. modify, adapt, translate, port or create derivative works from it;
+  3. publish, sublicense, sell, rent, lease or otherwise make it available to
+     any third party — including bundling it into another product, an app
+     store listing, a ROM, a container image or a hosted service;
+  4. use it, or any portion of it, in a commercial product or for commercial
+     advantage;
+  5. remove, obscure or alter this notice, or any copyright, attribution or
+     authorship notice in the Software.
+
+2. Rights granted
+-----------------
+You may:
+
+  1. view the source code and documentation on GitHub;
+  2. download and install an official release APK from this repository's
+     Releases page for personal, non-commercial use on devices you own;
+  3. fork or clone this repository for private study of the code, provided that
+     no copy and no derivative work is published or redistributed and every
+     notice is kept intact.
+
+3. Contributions
+----------------
+This is a personal, closed project. It does not accept pull requests, patches or
+code contributions, and nothing you send becomes part of the Software unless the
+copyright holder adopts it in writing.
+
+4. Names and marks
+------------------
+"PocketPG", the PocketPG logo, the banner artwork and the `in.pocketpg`
+application identifier are the copyright holder's. Nothing here grants a license
+to use them in a fork, a product or a publication.
+
+5. Third-party components
+-------------------------
+The Software downloads and runs components that belong to others and remain
+under their own licenses: PostgreSQL (PostgreSQL License), the Termux bootstrap
+and packages (see their upstream licenses), and `cloudflared` (Apache License
+2.0). Nothing in this license relicenses those components, and nothing in it
+grants rights to them.
+
+6. No warranty
+--------------
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE COPYRIGHT
+HOLDER DOES NOT WARRANT THAT THE SOFTWARE IS FREE OF DEFECTS, SECURE, OR FIT FOR
+ANY PARTICULAR USE, INCLUDING ITS USE AS A DATABASE SERVER.
+
+7. Limitation of liability
+--------------------------
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+SOFTWARE — INCLUDING, WITHOUT LIMITATION, DATA LOSS, DEVICE WEAR, SERVICE
+INTERRUPTION, OR COSTS OF SUBSTITUTE HOSTING.
+
+8. Term and termination
+-----------------------
+The limited rights in section 2 end automatically if you breach any term of this
+license. On termination you must stop using the Software and destroy any copies
+you hold.
+
+9. Permissions
+--------------
+For any use outside the terms above — including academic use, a commercial
+license, or redistribution — contact the copyright holder through
+https://github.com/hackerlemonaru.
